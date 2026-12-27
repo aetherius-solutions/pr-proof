@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Shop</string>
+    <!-- greeting -->
+    <string name="profile_greeting">Hello</string>
+    <string name="about_text">About us</string>
+    <string name="footer">Footer</string>
+</resources>

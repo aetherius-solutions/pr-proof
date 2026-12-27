@@ -1,0 +1,1 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"><androidx.fragment.app.FragmentContainerView android:name="androidx.navigation.fragment.NavHostFragment" app:navGraph="@navigation/legacy_graph"/></FrameLayout>

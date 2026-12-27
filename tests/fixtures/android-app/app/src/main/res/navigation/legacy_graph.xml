@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/legacy_graph" app:startDestination="@id/listFragment">
+    <fragment android:id="@+id/listFragment" android:name="com.example.shop.legacy.ListFragment" android:label="List">
+        <action android:id="@+id/action_list_to_item" app:destination="@id/itemFragment"/>
+    </fragment>
+    <fragment android:id="@+id/itemFragment" android:name="com.example.shop.legacy.ItemFragment" android:label="Item">
+        <deepLink app:uri="shop://item/{id}"/>
+    </fragment>
+</navigation>

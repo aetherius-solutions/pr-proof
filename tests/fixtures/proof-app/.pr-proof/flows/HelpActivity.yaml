@@ -1,0 +1,5 @@
+appId: com.example.proof
+---
+- launchApp
+- tapOn: "Open help"
+- assertVisible: "Help page"

@@ -1,0 +1,4 @@
+android:
+  avd: TEST_AVD
+  build: sh build.sh
+  apk: out/*.apk

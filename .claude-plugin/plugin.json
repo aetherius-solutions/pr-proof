@@ -1,0 +1,15 @@
+{
+  "name": "pr-proof",
+  "version": "0.1.0",
+  "description": "Finds the screens a pull request affects in native iOS (SwiftUI, UIKit) and Android (Compose, Views) apps, and makes before and after pictures of them.",
+  "author": { "name": "Aetherius Solutions", "url": "https://github.com/aetherius-solutions" },
+  "repository": "https://github.com/aetherius-solutions/pr-proof",
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "android",
+    "swiftui",
+    "compose",
+    "pull-request"
+  ]
+}

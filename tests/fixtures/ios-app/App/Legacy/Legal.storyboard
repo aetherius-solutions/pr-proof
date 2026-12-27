@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" initialViewController="nav-1">
+    <scenes>
+        <scene sceneID="s0">
+            <objects>
+                <navigationController id="nav-1" sceneMemberID="viewController">
+                    <connections><segue destination="vc-1" kind="relationship" relationship="rootViewController" id="r1"/></connections>
+                </navigationController>
+            </objects>
+        </scene>
+        <scene sceneID="s1">
+            <objects>
+                <viewController storyboardIdentifier="Terms" id="vc-1" customClass="TermsViewController" sceneMemberID="viewController">
+                    <view key="view" id="v1">
+                        <subviews>
+                            <label text="Terms" id="l1"/>
+                        </subviews>
+                    </view>
+                    <connections><segue destination="vc-2" kind="show" identifier="showLicenses" id="sg"/></connections>
+                </viewController>
+            </objects>
+        </scene>
+        <scene sceneID="s2">
+            <objects>
+                <viewController storyboardIdentifier="Licenses" title="Licenses" id="vc-2" sceneMemberID="viewController">
+                    <view key="view" id="v2"/>
+                </viewController>
+            </objects>
+        </scene>
+    </scenes>
+</document>

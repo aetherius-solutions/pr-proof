@@ -1,0 +1,5 @@
+appId: com.example.proof
+---
+- launchApp
+- tapOn: "Open price"
+- assertVisible: "Price page"

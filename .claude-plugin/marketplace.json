@@ -1,0 +1,12 @@
+{
+  "name": "pr-proof",
+  "description": "Before and after pictures for pull requests in native mobile apps.",
+  "owner": { "name": "Aetherius Solutions", "url": "https://github.com/aetherius-solutions" },
+  "plugins": [
+    {
+      "name": "pr-proof",
+      "source": "./",
+      "description": "Finds the screens a pull request affects in native iOS and Android apps, and makes before and after pictures of them."
+    }
+  ]
+}

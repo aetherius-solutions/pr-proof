@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="24dp">
+    <Button android:id="@+id/open_price" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open price" />
+    <Button android:id="@+id/open_help" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open help" />
+    <Button android:id="@+id/open_order" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open order" />
+    <Button android:id="@+id/open_secret" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open secret" />
+</LinearLayout>

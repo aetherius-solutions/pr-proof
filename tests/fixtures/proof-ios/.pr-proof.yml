@@ -1,0 +1,4 @@
+ios:
+  simulator: iPhone 17
+  build: sh build.sh
+  app: build/*.app

@@ -1,0 +1,7 @@
+appId: com.example.proof
+---
+- launchApp
+- tapOn: "Open price"
+- tapOn: "Note"
+- inputText: "${PR_PROOF_NOTE}"
+- assertVisible: "Price page"
